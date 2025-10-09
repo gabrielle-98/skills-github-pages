@@ -1,0 +1,5 @@
+---
+title: I UNDERSTAND
+date: 2025-10-09
+---
+I THINK I FINALLY UNDERSTAND!!!!!!!!!!
